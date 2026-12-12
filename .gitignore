@@ -1,0 +1,80 @@
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE settings
+.idea/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets
+data/raw/
+data/external/
+data/processed/
+
+# Local audit reports
+reports/*.csv
+
+# Database backups
+*.dump
+*.backup
+
+# BEGIN MarketPulse release safety
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+secrets.toml
+.pgpass
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# Keep data and derived artifacts local until individually reviewed
+/data/
+/reports/
+/models/
+/dashboard/datalens_exports/
+/dashboard/report_inventory.json
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.gz
+*.zip
+*.log
+*.sqlite*
+*.duckdb
+*.xlsx
+*.pdf
+# Local diagnostic outputs
+/project_inventory.txt
+/integration_audit.json
+/integration_summary.json
+/reproducibility_summary.json
+/release_audit.json
+/release_prep.py
+# END MarketPulse release safety

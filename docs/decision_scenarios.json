@@ -1,0 +1,51 @@
+{
+    "currency": "BRL",
+    "horizon_days": 60,
+    "budget_brl": 1500.0,
+    "manager_capacity": 50,
+    "net_contribution_rate": 0.15,
+    "scenarios": {
+        "conservative": {
+            "activation_delta": 0.0,
+            "conditional_gmv_growth": 0.0
+        },
+        "base": {
+            "activation_delta": 0.03,
+            "conditional_gmv_growth": 0.05
+        },
+        "optimistic": {
+            "activation_delta": 0.06,
+            "conditional_gmv_growth": 0.1
+        }
+    },
+    "groups": {
+        "direct_traffic": {
+            "support_cost_brl": 15.0,
+            "eligible_sellers": 53
+        },
+        "organic_search": {
+            "support_cost_brl": 15.0,
+            "eligible_sellers": 226
+        },
+        "paid_search": {
+            "support_cost_brl": 15.0,
+            "eligible_sellers": 161
+        },
+        "pooled_small_channels": {
+            "support_cost_brl": 15.0,
+            "eligible_sellers": 26
+        },
+        "referral": {
+            "support_cost_brl": 15.0,
+            "eligible_sellers": 20
+        },
+        "social": {
+            "support_cost_brl": 15.0,
+            "eligible_sellers": 63
+        },
+        "unknown": {
+            "support_cost_brl": 15.0,
+            "eligible_sellers": 174
+        }
+    }
+}

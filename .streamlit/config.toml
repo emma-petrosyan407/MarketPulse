@@ -1,0 +1,26 @@
+# MarketPulse v0.2 — native switchable themes
+[theme]
+base = "dark"
+font = "sans-serif"
+
+[theme.dark]
+primaryColor = "#4DD6BB"
+backgroundColor = "#0D1420"
+secondaryBackgroundColor = "#172334"
+textColor = "#E6EDF8"
+chartCategoricalColors = ["#4DD6BB", "#7198F5", "#F3AE76", "#B4A0F5", "#E580A6"]
+
+[theme.dark.sidebar]
+backgroundColor = "#121C2C"
+secondaryBackgroundColor = "#172334"
+
+[theme.light]
+primaryColor = "#087F73"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#E9EFF6"
+textColor = "#182537"
+chartCategoricalColors = ["#168F83", "#5279D6", "#C47A36", "#7856B6", "#B94F79"]
+
+[theme.light.sidebar]
+backgroundColor = "#EFF4F9"
+secondaryBackgroundColor = "#FFFFFF"
